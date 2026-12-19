@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="24 20 66 66">
+  <!-- Cipher mark: a speech bubble with a scrambled line, the family wink and a sparkle. -->
+  <path d="M40,32 H68 A10,10 0 0 1 78,42 V64 A10,10 0 0 1 68,74 H50 L38,83 V74 A10,10 0 0 1 30,64 V42 A10,10 0 0 1 40,32 Z" fill="#FFC94D"/>
+  <path d="M40,42 h5 M49,42 h9 M62,42 h6" stroke="#D9A233" stroke-width="2.8" stroke-linecap="round"/>
+  <circle cx="46" cy="52" r="3.4" fill="#15161C"/>
+  <path d="M58,52 L67,49" stroke="#15161C" stroke-width="3.8" stroke-linecap="round"/>
+  <path d="M44,60 Q54,70 66,57" fill="none" stroke="#15161C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M84,22 l2.4,6.4 l6.4,2.4 l-6.4,2.4 l-2.4,6.4 l-2.4,-6.4 l-6.4,-2.4 l6.4,-2.4 Z" fill="#FFE7B0"/>
+</svg>

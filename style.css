@@ -1,0 +1,16 @@
+body { padding: 22px; max-width: 680px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px; }
+header { display: flex; gap: 14px; align-items: center; }
+header h1 { margin: 0; font-size: 22px; }
+header p { margin: 2px 0 0; }
+section { display: flex; flex-direction: column; gap: 8px; }
+.hidden { display: none; }
+textarea { min-height: 120px; resize: vertical; line-height: 1.45; }
+#output.mono { font-family: ui-monospace, "DejaVu Sans Mono", Consolas, monospace; font-size: 13px; word-break: break-all; }
+label { font-size: 13px; color: var(--hub-muted); margin-top: 4px; }
+.row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.grow { flex: 1; }
+.small { font-size: 12.5px; margin: 0; }
+.status { min-height: 1.3em; margin: 2px 0 0; font-size: 14px; }
+.status.ok { color: var(--hub-mint); }
+.status.bad { color: var(--hub-red); }
+.foot { margin-top: 4px; line-height: 1.5; }

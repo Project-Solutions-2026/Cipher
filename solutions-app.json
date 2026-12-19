@@ -1,0 +1,9 @@
+{
+  "name": "Cipher",
+  "description": "Scramble a message with a password before you paste it into any chat or email. Only someone with the password can read it.",
+  "version": "1.0.0",
+  "author": "Project Solutions",
+  "entry": "index.html",
+  "icon": "icon.svg",
+  "permissions": []
+}
