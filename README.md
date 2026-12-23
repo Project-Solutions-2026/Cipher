@@ -4,6 +4,16 @@ Scramble a message with a password, then paste it into any chat, email or note. 
 
 ![Cipher in Solutions Hub](screenshot.png)
 
+## Videos
+
+How to use it (57 s):
+
+https://github.com/user-attachments/assets/e5148e18-3818-4621-ae37-d0bad4dac1cf
+
+Promo (31 s):
+
+https://github.com/user-attachments/assets/4686f8ca-f965-458c-baa6-c0e0db7b942e
+
 ## Install it
 
 You need Solutions Hub 0.3 or newer. In the hub, go to Home, Community app, Add from GitHub, and paste:
